@@ -30,12 +30,12 @@
     <!-- 🔹 Distribution Management for Nexus -->
     <distributionManagement>
         <repository>
-            <id>nexus-releases</id>
-            <url>http://<your-nexus-ip>:8081/repository/maven-releases/</url>
+            <id>maven-releases</id>
+            <url>http://43.204.101.118:8081/repository/maven-releases/</url>
         </repository>
         <snapshotRepository>
-            <id>nexus-snapshots</id>
-            <url>http://<your-nexus-ip>:8081/repository/maven-snapshots/</url>
+            <id>maven-snapshots</id>
+            <url>http://43.204.101.118:8081/repository/maven-snapshots/</url>
         </snapshotRepository>
     </distributionManagement>
 
